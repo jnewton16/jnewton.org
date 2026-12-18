@@ -5,10 +5,54 @@ author: Jordon Newton
 status: Working Paper
 description: Working Paper
 stage: working-paper
+
+abstract: |
+  Ballot initiatives serve as one of the strongest oversight mechanisms for citizens to check the behavior of elected officials. Yet those same officials can have significant discretion over the ballot initiative process with minimal oversight. I argue that partisan officials can exploit this discretion by utilizing complex ballot language to influence electoral outcomes. I test this argument by analyzing the complexity of more than 1,000 ballot questions across 13 states. I find that partisan officials write more complex summaries for citizen initiatives than they do for their legislative counterparts, making them more difficult to read and process. To isolate whether this difference is due to legal complexity rather than partisan incentives, I develop a novel approach for generating synthetic benchmarks derived from the legal text of each proposal. My results indicate that partisan incentives contribute to the increased complexity of citizen initiated proposals. Finally, I examine how changes in complexity levels are associated with lower overall support. My findings demonstrate that concerns over partisan election administration extend to less visible areas where administrators have discretion.
+
+featured-summary: |
+  I examine how partisans can use administrative discretion over ballot summary language as a means to limit the ability of citizens to hold legislators accountable through ballot measures.
+  
+materials:
+  - label: Current Version
+    url: administering_their_own_accountability.pdf
+
 ---
 
-**Working Paper**
+
+::: {.cv-toolbar}
+
+[<i class="bi bi-file-earmark-pdf"></i> Working Paper](administering_their_own_accountability.pdf){.btn .btn-primary target="_blank"}
+
+:::
+
+::: {.feature-panel}
+
+**Research Recognition**
+
+- Best Graduate Student Poster Award, State Politics
+  and Policy Conference (2025).
+- First Place, Social Sciences Division, Graduate
+  Research Symposium, Washington University in
+  St. Louis (2025).
+
+:::
+
 
 <!-- Add an abstract here, then add links to any public paper or replication files. -->
 
 [Back to research](../index.qmd)
+
+## Manuscript
+
+
+```{=html}
+<details class="research-abstract">
+  <summary>Read the working paper</summary>
+  <iframe
+    src="administering_their_own_accountability.pdf"
+    class="pdf-viewer"
+    title="Working paper manuscript"
+    loading="lazy">
+  </iframe>
+</details>
+```

@@ -99,3 +99,25 @@
   border: 0;
   font-size: 2rem;
 }
+
+/* Theme-aware primary document buttons */
+
+.cv-toolbar .btn-primary {
+  background-color: var(--bs-body-color);
+  color: var(--bs-body-bg);
+  border: 1px solid var(--bs-body-color);
+  padding: .65rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color .15s,
+              color .15s,
+              border-color .15s;
+}
+
+.cv-toolbar .btn-primary:hover,
+.cv-toolbar .btn-primary:focus-visible {
+  background-color: var(--brass);
+  color: #233e34;
+  border-color: var(--brass);
+}
