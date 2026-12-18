@@ -1,0 +1,101 @@
+.featured-carousel {background:var(--panel);border-top:4px solid var(--brass);padding:clamp(1rem,3vw,2rem);margin:1.5rem 0 3rem;}
+.featured-slide {min-height:12rem;} .featured-slide[hidden],.carousel-controls[hidden]{display:none!important;}
+.featured-slide h3 {font-size:clamp(1.4rem,3vw,2rem);margin:.5rem 0 1rem;}
+.carousel-controls {display:flex;gap:.5rem;flex-wrap:wrap;border-top:1px solid var(--edge);padding-top:1rem;align-items:center;}
+.carousel-controls button {background:transparent;color:inherit;border:1px solid var(--edge);padding:.35rem .7rem;border-radius:4px;}
+.carousel-controls button[aria-current=true]{border:2px solid var(--brass);font-weight:bold;}
+.carousel-controls button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+
+.timeline-panel {background:var(--panel);padding:1.4rem;border-top:4px solid var(--brass);}
+.timeline-panel h2{font-size:1.4rem;margin-top:0;}
+.timeline-entry {border-left:2px solid var(--brass);padding:0 0 1.2rem 1rem;position:relative;}
+.timeline-entry:before{content:'';position:absolute;left:-6px;top:.6rem;width:10px;height:10px;background:var(--brass);border-radius:50%;}
+.timeline-entry summary{cursor:pointer;list-style-position:outside;margin-left:.5rem;}
+.timeline-entry summary span,.timeline-entry summary strong{display:block;}
+.timeline-entry p{font-size:.9rem;margin:.6rem 0;overflow-wrap:anywhere;}
+.research-entry {border-bottom:1px solid var(--edge);padding:1.2rem 0;}
+.research-entry h3{font-size:1.35rem;margin:.3rem 0;}
+.research-entry h3 a,.featured-slide h3 a{color:inherit;text-decoration:none;}
+.research-entry h3 a:hover,.featured-slide h3 a:hover{text-decoration:underline;}
+.research-authors{margin:.4rem 0;}.research-actions{font-size:.95rem;}
+.research-abstract{margin-top:.8rem;padding:.6rem 1rem;background:var(--panel);border-left:3px solid var(--brass);}
+.research-abstract summary{cursor:pointer;font-weight:600;}.research-abstract p{margin:.7rem 0;}
+@media(max-width:800px){.featured-slide{min-height:0;}}
+
+/* v0.4.1: hierarchy and contrast */
+.research-group { margin: 1.75rem 0 2.5rem; border: 1px solid var(--edge); border-radius: 4px; overflow: hidden; }
+.research-group-heading { display: flex; align-items: center; gap: .8rem; padding: 1rem 1.25rem; background: var(--panel); border-left: 5px solid var(--brass); cursor: pointer; list-style: none; }
+.research-group-heading::-webkit-details-marker { display: none; }
+.research-group-heading::after { content: '+'; font-size: 1.4rem; margin-left: .25rem; }
+.research-group[open] > .research-group-heading::after { content: '−'; }
+.research-group-title { font-family: 'Source Serif 4', Georgia, serif; font-size: clamp(1.45rem, 3vw, 1.95rem); font-weight: 600; line-height: 1.2; }
+.research-count { margin-left: auto; font-size: .85rem; white-space: nowrap; }
+.research-group-body { padding: 0 1.25rem; }
+.research-group-body .research-entry { padding: 1.35rem 0; border-bottom: 1px solid var(--edge); }
+.research-group-body .research-entry:last-child { border-bottom: 0; }
+.research-group-body .research-entry h3 { font-size: 1.2rem; line-height: 1.4; font-weight: 600; }
+.research-group-body .research-entry .eyebrow { font-size: .72rem; }
+.cv-toolbar .btn-outline-secondary { background: var(--bs-body-color); color: var(--bs-body-bg); border-color: var(--bs-body-color); }
+.cv-toolbar .btn-outline-secondary:hover, .cv-toolbar .btn-outline-secondary:focus-visible { background: var(--accent); color: var(--bs-body-bg); border-color: var(--accent); }
+.cv-toolbar .btn:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+
+
+.about-biography p { margin-bottom: 1.25rem; }
+.hero-copy { font-size: 1.08rem; line-height: 1.65; }
+.hero-copy p { margin-bottom: 1rem; }
+.hero-copy .hero-link { margin-top: .15rem; }
+@media(max-width: 700px) {  .research-group-heading { padding: .85rem; } .research-group-body { padding: 0 .85rem; } }
+
+/* Timeline contrast */
+
+
+
+.about-layout .timeline-panel { color: var(--bs-body-color); overflow-wrap: anywhere; }
+.about-layout .timeline-entry summary { color: var(--bs-body-color); }
+
+.professional-icons { display: flex; align-items: center; gap: .65rem; margin: .75rem 0 1rem; }
+.professional-icons a { display: inline-flex; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem; color: var(--accent); border: 1px solid var(--edge); border-radius: 4px; text-decoration: none; }
+.professional-icons svg { width: 1.3rem; height: 1.3rem; }
+.professional-icons a:hover, .professional-icons a:focus-visible { color: var(--bs-body-color); border-color: var(--brass); outline: 2px solid var(--brass); outline-offset: 2px; }
+
+/* v0.4.3: isolate the About layout from Quarto's named-column grid. */
+#quarto-document-content > .about-layout {
+  grid-column: body-start / body-end !important;
+  display: flex !important;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: clamp(1.5rem, 4vw, 3rem);
+  width: 100%;
+  max-width: 1100px;
+  margin-inline: auto;
+  box-sizing: border-box;
+  min-width: 0;
+}
+#quarto-document-content > .about-layout > .about-biography,
+#quarto-document-content > .about-layout > .about-sidebar {
+  display: block !important;
+  grid-column: auto !important;
+  grid-row: auto !important;
+  width: auto !important;
+  min-width: 0;
+  max-width: none;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+#quarto-document-content > .about-layout > .about-biography { flex: 1.8 1 0%; }
+#quarto-document-content > .about-layout > .about-sidebar { flex: 1 1 0%; }
+#quarto-document-content .about-sidebar > .timeline-panel { display: block; width: 100%; box-sizing: border-box; margin: 0; }
+@media (max-width: 900px) {
+  #quarto-document-content > .about-layout { flex-direction: column; }
+  #quarto-document-content > .about-layout > .about-biography,
+  #quarto-document-content > .about-layout > .about-sidebar { flex: none; width: 100% !important; }
+}
+/* Custom About page heading */
+
+.about-biography > h1.about-heading {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  padding: 0;
+  border: 0;
+  font-size: 2rem;
+}

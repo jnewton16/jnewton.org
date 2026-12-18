@@ -1,0 +1,52 @@
+
+---
+title: About
+page-layout: full
+include-in-header:
+  text: |
+    <style>
+      #title-block-header {
+        display: none !important;
+      }
+    </style>
+---
+
+:::: {.about-layout}
+
+::: {.about-biography}
+
+```{=html}
+<h1 class="about-heading">About</h1>
+```
+
+
+I am a postdoctoral researcher at the [Center for Effective Lawmaking](https://thelawmakers.org/) at Vanderbilt University. In Fall 2027, I will join Oakland University as an Assistant Professor of Political Science.
+
+I earned my Ph.D. in Political Science at Washington University in St. Louis. My research centers on U.S. elections, Congress, and state legislatures, particularly how electoral systems and legislative processes influence representational outcomes. My work has appeared in *Legislative Studies Quarterly* and *Urban Affairs Review*.
+
+Before entering academia, I worked at the Citizens Research Council of Michigan, analyzing state policy and communicating research through reports and presentations. My work included testimony before the House Transportation Committee on highway funding, public presentations on ballot issues, and conversations with stakeholders about Michigan's research needs. My forthcoming appointment at Oakland marks a return to the state where I studied public policy and worked in applied research.
+
+I earned my B.S. in Economics at Gonzaga University in 2015 and my Master of Public Policy at Michigan State University in 2017.
+
+Outside of my academic interests, I'm usually watching Gonzaga basketball, lamenting the state of Cardinals baseball, or hanging out with my dog Mio. She disapproves of all my other interests, and her side-eye will make sure everyone knows that.
+
+{{< include components/_professional-links.qmd >}}
+
+[Curriculum vitae](cv.qmd)
+:::
+
+::: {.about-sidebar}
+<!-- BEGIN TIMELINE -->
+
+```{=html}
+<aside class="timeline-panel"><h2>Academic &amp; professional journey</h2><p>Select an entry to learn more.</p><details class="timeline-entry"><summary><span class="eyebrow">Fall 2027 · Forthcoming</span><strong>Oakland University</strong><span>Assistant Professor of Political Science</span></summary><p>Returning to Michigan to join Oakland University.</p><p><a href="https://www.oakland.edu/">Institutional website</a></p></details>
+<details class="timeline-entry"><summary><span class="eyebrow">2026–2027</span><strong>Vanderbilt University</strong><span>Postdoctoral Researcher</span></summary><p>Center for Effective Lawmaking.</p><p><a href="https://thelawmakers.org/">Institutional website</a></p></details>
+<details class="timeline-entry"><summary><span class="eyebrow">2026</span><strong>Washington University in St. Louis</strong><span>Ph.D. in Political Science</span></summary><p>Fields: American Politics and Quantitative Methods. Dissertation: Three Papers on the Impacts of Electoral Rules on the Behavior of Politicians.</p><p><a href="https://washu.edu/">Institutional website</a></p></details>
+<details class="timeline-entry"><summary><span class="eyebrow">2017–2020</span><strong>Citizens Research Council of Michigan</strong><span>Research Associate</span></summary><p>Applied state policy research, reports, presentations and stakeholder engagement.</p><p><a href="https://crcmich.org/">Institutional website</a></p></details>
+<details class="timeline-entry"><summary><span class="eyebrow">2017</span><strong>Michigan State University</strong><span>Master of Public Policy</span></summary><p>Graduate training in public policy.</p><p><a href="https://msu.edu/">Institutional website</a></p></details>
+<details class="timeline-entry"><summary><span class="eyebrow">2015</span><strong>Gonzaga University</strong><span>B.S. in Economics</span></summary><p>Minor in Political Science.</p><p><a href="https://www.gonzaga.edu/">Institutional website</a></p></details></aside>
+```
+
+<!-- END TIMELINE -->
+:::
+::::

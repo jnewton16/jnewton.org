@@ -1,0 +1,13 @@
+---
+title: The Urban-Rural Divide, State Legislators, and Substantive Representation
+author: Jordon Newton
+status: Research in Progress
+description: Research in Progress
+stage: in-progress
+---
+
+**Research in Progress**
+
+<!-- Add an abstract here, then add links to any public paper or replication files. -->
+
+[Back to research](../index.qmd)

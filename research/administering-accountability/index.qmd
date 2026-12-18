@@ -1,0 +1,14 @@
+---
+title: 'Administering Their Own Accountability: Partisan Discretion in the Administration
+  of Direct Democracy'
+author: Jordon Newton
+status: Working Paper
+description: Working Paper
+stage: working-paper
+---
+
+**Working Paper**
+
+<!-- Add an abstract here, then add links to any public paper or replication files. -->
+
+[Back to research](../index.qmd)

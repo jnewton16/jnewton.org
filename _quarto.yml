@@ -1,0 +1,31 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: components/build.R
+  resources:
+    - files/**
+website:
+  title: "Jordon Newton"
+  navbar:
+    right:
+      - href: index.qmd
+        text: Home
+      - href: research/index.qmd
+        text: Research
+      - href: teaching/index.qmd
+        text: Teaching
+      - href: cv.qmd
+        text: CV
+      - href: about.qmd
+        text: About
+  page-footer: "Jordon Newton · Political Science"
+  search: true
+format:
+  html:
+    theme:
+      light: [cosmo, styles/light.scss]
+      dark: [cosmo, styles/dark.scss]
+    css:
+      - styles/components.css
+      - styles/v04.css
+    toc: false

@@ -1,0 +1,21 @@
+---
+title: 'Short-Haul Moves and the Political Geography of Partisanship: Intrametropolitan
+  Migration as a Force for Change in US Politics'
+author: Jim Gimpel, Jordon Newton, Andrew Reeves
+status: Published
+description: Urban Affairs Review (2025)
+year: 2025
+doi: 10.1177/10780874251380677
+stage: publication
+publication-venue: Urban Affairs Review
+---
+
+**Published**
+
+*Urban Affairs Review* (2025)
+
+[Journal article](https://doi.org/10.1177/10780874251380677)
+
+<!-- Add an abstract here, then add links to any public paper or replication files. -->
+
+[Back to research](../index.qmd)

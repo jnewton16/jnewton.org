@@ -1,0 +1,13 @@
+---
+title: 'Here Today, Gone Tomorrow: Term Limits and Lawmaking Incentives in State Legislatures'
+author: Jordon Newton
+status: Working Paper
+description: Working Paper
+stage: working-paper
+---
+
+**Working Paper**
+
+<!-- Add an abstract here, then add links to any public paper or replication files. -->
+
+[Back to research](../index.qmd)

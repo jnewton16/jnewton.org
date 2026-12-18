@@ -1,0 +1,20 @@
+---
+title: 'Maybe Later: Term Limits and Strategy Behind Candidate Entry'
+author: Jordon Newton
+status: Published
+description: Legislative Studies Quarterly (2024)
+year: 2024
+doi: 10.1111/lsq.12489
+stage: publication
+publication-venue: Legislative Studies Quarterly
+---
+
+**Published**
+
+*Legislative Studies Quarterly* (2024)
+
+[Journal article](https://doi.org/10.1111/lsq.12489)
+
+<!-- Add an abstract here, then add links to any public paper or replication files. -->
+
+[Back to research](../index.qmd)

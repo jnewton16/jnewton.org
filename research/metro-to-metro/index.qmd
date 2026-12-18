@@ -1,0 +1,13 @@
+---
+title: Metro-to-Metro Migration and Political Sorting Within States
+author: Jim Gimpel, Jordon Newton, Andrew Reeves
+status: Under Review
+description: Under Review
+stage: working-paper
+---
+
+**Under Review**
+
+<!-- Add an abstract here, then add links to any public paper or replication files. -->
+
+[Back to research](../index.qmd)

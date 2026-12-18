@@ -1,0 +1,13 @@
+/.quarto/
+/_site/
+/.Rproj.user/
+.Rhistory
+.RData
+.DS_Store
+
+**/*.quarto_ipynb
+
+/site_libs/
+**/*_files/
+__MACOSX/
+._*

@@ -1,0 +1,77 @@
+---
+title: "Home"
+page-layout: full
+format:
+  html:
+    title-block-style: none
+---
+
+::: {.hero .hero-layout}
+::: {.hero-main}
+[POLITICAL SCIENCE / AMERICAN POLITICS]{.eyebrow}
+
+# Jordon Newton
+
+::: {.gold-rule}
+:::
+
+::: {.hero-copy}
+**Postdoctoral Researcher**  
+Center for Effective Lawmaking · Vanderbilt University  
+[Incoming Assistant Professor of Political Science, Oakland University (Fall 2027)]{.incoming-appointment}
+
+My work examines how institutions and political context shape representation in American politics. I am particularly interested in whether institutional rules and changes in legislative institutions create moral hazards for elected officials, and how shifting political contexts shape representation.
+
+Before pursuing my doctorate at Washington University in St. Louis, I worked in applied state policy research at the Citizens Research Council of Michigan. That experience continues to inform my academic interests in legislative behavior and policymaking, and my forthcoming appointment at Oakland marks a return to Michigan.
+
+{{< include components/_professional-links.qmd >}}
+
+[More about me](about.qmd){.hero-link} [Curriculum vitae](cv.qmd){.hero-link}
+:::
+:::
+
+::: {.portrait-frame}
+![](images/headshot.webp){.portrait-image fig-alt="Portrait of Jordon Newton"}
+
+:::
+:::
+
+
+```{=html}
+<div class="panel-grid">
+<a class="nav-panel" href="research/index.html"><svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a3 3 0 0 0-3-2H4zM20 4h-6a2 2 0 0 0-2 2v14a3 3 0 0 1 3-2h5z"/></svg><h2>Research</h2><p>Publications, working papers, and ongoing projects.</p><span class="panel-action">Explore research <span aria-hidden="true">&#8594;</span></span></a>
+<a class="nav-panel" href="teaching/index.html"><svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><h2>Teaching</h2><p>Course information and resources coming Fall 2027.</p><span class="panel-action">Teaching information <span aria-hidden="true">&#8594;</span></span></a>
+<a class="nav-panel" href="cv.html"><svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8M8 17h8"/></svg><h2>Curriculum vitae</h2><p>Academic appointments, scholarship, and professional experience.</p><span class="panel-action">View CV <span aria-hidden="true">&#8594;</span></span></a>
+</div>
+```
+
+::: {.section-heading}
+## Selected research
+
+[View all research →](research/index.qmd)
+:::
+
+<!-- BEGIN FEATURED -->
+
+```{=html}
+<section class="featured-carousel" aria-label="Featured research" aria-live="off" data-interval="10000"><article class="featured-slide"><div class="eyebrow">Working Paper</div><h3><a href="research/administering-accountability/index.html">Administering Their Own Accountability: Partisan Discretion in the Administration of Direct Democracy</a></h3><p><strong>Jordon Newton</strong></p><div class="research-actions"><a href="research/administering-accountability/index.html">Project details</a></div></article>
+<article class="featured-slide"><div class="eyebrow">Legislative Studies Quarterly · 2024</div><h3><a href="research/maybe-later/index.html">Maybe Later: Term Limits and Strategy Behind Candidate Entry</a></h3><p><strong>Jordon Newton</strong></p><div class="research-actions"><a href="research/maybe-later/index.html">Project details</a> <span aria-hidden="true">·</span> <a href="https://doi.org/10.1111/lsq.12489">Journal article</a></div></article><div class="carousel-controls" hidden><button type="button" data-prev aria-label="Previous project">&#8592;</button><button type="button" data-slide="0" aria-label="Project 1">1</button><button type="button" data-slide="1" aria-label="Project 2">2</button><button type="button" data-next aria-label="Next project">&#8594;</button><button type="button" data-pause>Pause rotation</button></div></section><script>(() => {
+ const root=document.querySelector('.featured-carousel'); if(!root)return;
+ const slides=[...root.querySelectorAll('.featured-slide')], dots=[...root.querySelectorAll('[data-slide]')];
+ const pause=root.querySelector('[data-pause]'), controls=root.querySelector('.carousel-controls');
+ if(slides.length<2)return; controls.hidden=false;
+ let current=0, timer=null, stopped=false;
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ function show(i){current=(i+slides.length)%slides.length;slides.forEach((s,j)=>s.hidden=j!==current);dots.forEach((d,j)=>d.setAttribute('aria-current',j===current?'true':'false'));}
+ function clear(){clearInterval(timer);timer=null;}
+ function stop(){stopped=true;clear();pause.textContent='Auto-rotation stopped';pause.disabled=true;root.setAttribute('aria-live','polite');}
+ function start(){if(!stopped&&!reduced.matches&&!document.hidden&&!root.matches(':hover')&&!timer)timer=setInterval(()=>show(current+1),Number(root.dataset.interval)||10000);}
+ show(0); root.addEventListener('pointerenter',clear);root.addEventListener('pointerleave',start);
+ root.addEventListener('focusin',stop);root.addEventListener('click',stop);
+ root.querySelector('[data-prev]').addEventListener('click',()=>show(current-1));root.querySelector('[data-next]').addEventListener('click',()=>show(current+1));dots.forEach((d,i)=>d.addEventListener('click',()=>show(i)));
+ root.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();stop();show(current+(e.key==='ArrowLeft'?-1:1));}});
+ document.addEventListener('visibilitychange',()=>document.hidden?clear():start());reduced.addEventListener('change',()=>{if(reduced.matches)stop();});if(reduced.matches)stop();else start();
+})();</script>
+```
+
+<!-- END FEATURED -->

@@ -1,0 +1,11 @@
+---
+title: Teaching
+---
+
+::: {.feature-panel}
+[COMING FALL 2027]{.eyebrow}
+
+## Teaching at Oakland University
+
+Course information, teaching materials, and student resources will be available here beginning in the 2027–28 academic year.
+:::
