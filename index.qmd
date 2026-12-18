@@ -18,11 +18,13 @@ format:
 ::: {.hero-copy}
 **Postdoctoral Researcher**  
 Center for Effective Lawmaking · Vanderbilt University  
-[Incoming Assistant Professor of Political Science, Oakland University (Fall 2027)]{.incoming-appointment}
+[Upcoming: Assistant Professor of Political Science, Oakland University (Fall 2027)]{.incoming-appointment}
 
-My work examines how institutions and political context shape representation in American politics. I am particularly interested in whether institutional rules and changes in legislative institutions create moral hazards for elected officials, and how shifting political contexts shape representation.
+Welcome! I'm Jordon Newton, a postdoctoral research associate with the Center for Effective Lawmaking at Vanderbilt University. In Fall 2027, I will join the Department of Political Science at Oakland University as an Assistant Professor.
 
-Before pursuing my doctorate at Washington University in St. Louis, I worked in applied state policy research at the Citizens Research Council of Michigan. That experience continues to inform my academic interests in legislative behavior and policymaking, and my forthcoming appointment at Oakland marks a return to Michigan.
+My work examines how institutions and political context shape representation in American politics. I am particularly interested in whether institutional rules and changes in legislative structures create moral hazards for elected officials, and how shifting political contexts shape representation.
+
+I earned my Ph.D. in Political Science at Washington University in St. Louis in 2026. Prior to pursuing my doctorate, I worked as a state policy researcher at the Citizens Research Council of Michigan. As a scholar and teacher, I aim to bridge academic understandings of politics with the practical realities of governing and representation.
 
 {{< include components/_professional-links.qmd >}}
 

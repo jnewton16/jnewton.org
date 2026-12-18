@@ -1,44 +1,38 @@
 - institution: Oakland University
   position: Assistant Professor of Political Science
   period: Fall 2027 · Forthcoming
-  description: Returning to Michigan to join Oakland University.
+  description: I will begin at Oakland in August 2027.
   links:
-  - label: Institutional website
-    url: https://www.oakland.edu/
+  - label: Department Website
+    url: https://www.oakland.edu/polisci/
 - institution: Vanderbilt University
   position: Postdoctoral Researcher
   period: 2026–2027
-  description: Center for Effective Lawmaking.
+  description: Worked as a postdoctoral researcher with the Center for Effective Lawmaking.
   links:
-  - label: Institutional website
+  - label: Center for Effective Lawmaking
     url: https://thelawmakers.org/
 - institution: Washington University in St. Louis
   position: Ph.D. in Political Science
-  period: '2026'
+  period: '2020-2026'
   description: 'Fields: American Politics and Quantitative Methods. Dissertation:
     Three Papers on the Impacts of Electoral Rules on the Behavior of Politicians.'
   links:
-  - label: Institutional website
-    url: https://washu.edu/
+  - label: Department website
+    url: https://polisci.washu.edu/
 - institution: Citizens Research Council of Michigan
   position: Research Associate
   period: 2017–2020
-  description: Applied state policy research, reports, presentations and stakeholder
-    engagement.
+  description: Conducted applied state government research, engaged with policy stakeholders,
+    and communicated policy issues to the public both via writing and presentation.
   links:
-  - label: Institutional website
+  - label: Learn More Here
     url: https://crcmich.org/
 - institution: Michigan State University
   position: Master of Public Policy
   period: '2017'
-  description: Graduate training in public policy.
-  links:
-  - label: Institutional website
-    url: https://msu.edu/
+  description: Graduate training in public policy; served as assistant policy debate coach.
 - institution: Gonzaga University
   position: B.S. in Economics
   period: '2015'
   description: Minor in Political Science.
-  links:
-  - label: Institutional website
-    url: https://www.gonzaga.edu/
