@@ -9,6 +9,9 @@ project:
 website:
   title: "Jordon Newton"
   site-url: https://www.jnewton.org
+  favicon: images/favicon.svg
+  description: "I am a political scientist studying political institutions, legislative behavior, and representation in American politics."
+  image: images/social-preview.png
   navbar:
     right:
       - href: index.qmd
