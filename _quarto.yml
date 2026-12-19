@@ -4,6 +4,8 @@ project:
   pre-render: components/build.R
   resources:
     - files/**
+    - pdfjs/**
+    - research/**/*.pdf
 website:
   title: "Jordon Newton"
   navbar:

@@ -121,3 +121,36 @@
   color: #233e34;
   border-color: var(--brass);
 }
+
+/* Research section and abstract contrast */
+
+.research-group-heading {
+  color: var(--bs-body-color) !important;
+}
+
+.research-group-title {
+  color: var(--bs-body-color) !important;
+}
+
+.research-count {
+  color: var(--accent) !important;
+}
+
+.research-group-heading::after {
+  color: var(--accent);
+}
+
+.research-abstract summary {
+  color: var(--bs-body-color) !important;
+}
+
+.research-abstract summary::marker {
+  color: var(--accent);
+}
+
+/* Subtle interaction feedback */
+
+.research-group-heading:hover .research-group-title,
+.research-abstract summary:hover {
+  color: var(--accent) !important;
+}

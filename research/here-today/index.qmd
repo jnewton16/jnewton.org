@@ -1,13 +1,41 @@
 ---
-title: 'Here Today, Gone Tomorrow: Term Limits and Lawmaking Incentives in State Legislatures'
+title: 'Less Experience, More Significant Lawmaking: the Effect of Term Limits in American State Legislatures'
 author: Jordon Newton
 status: Working Paper
 description: Working Paper
-stage: working-paper
+stage: working-paper 
+abstract:  |
+ How do term limits shape lawmaking in state legislatures? I argue that term limits cause two shifts in the lawmaking process: an increase in legislators seeking legacy building legislation, and a reduction in the experience necessary to see these laws through the legislative process. As a result, majority-party leaders are able to exert control over the most important pieces of legislation. Using a combination of legislative effectiveness scores and sponsorship of Substantive and Significant legislation, or non-commemorative bills that appear in state newspapers, I examine how term limits reshape lawmaking effort and power in state legislatures. I find that there is a universal increase in the demand for Substantive and Significant legislation, though majority-party leaders disproportionately succeed in converting more Substantive and Significant laws. This results in majority parties increasing their grasp on policy priorities. These results speak to the prospective nature of legislators and strengthening of party leadership in the absence of experience.
+
+materials:
+  - label: Current Version
+    url: term_limits_legislator_effectiveness.pdf
+
 ---
 
-**Working Paper**
+::: {.cv-toolbar}
+
+[<i class="bi bi-file-earmark-pdf"></i> Working Paper](term_limits_legislator_effectiveness.pdf){.btn .btn-primary target="_blank"}
+
+:::
+
 
 <!-- Add an abstract here, then add links to any public paper or replication files. -->
 
 [Back to research](../index.qmd)
+
+## Manuscript
+
+
+
+```{=html}
+<details class="research-abstract">
+  <summary>Read the working paper</summary>
+```
+
+{{< pdf-viewer research/here-today/term_limits_legislator_effectiveness.pdf ../../ >}}
+
+```{=html}
+</details>
+```
+

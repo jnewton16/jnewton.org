@@ -27,7 +27,7 @@ materials:
 
 ::: {.feature-panel}
 
-**Research Recognition**
+**Awards**
 
 - Best Graduate Student Poster Award, State Politics
   and Policy Conference (2025).
@@ -44,15 +44,14 @@ materials:
 
 ## Manuscript
 
-
 ```{=html}
 <details class="research-abstract">
   <summary>Read the working paper</summary>
-  <iframe
-    src="administering_their_own_accountability.pdf"
-    class="pdf-viewer"
-    title="Working paper manuscript"
-    loading="lazy">
-  </iframe>
+```
+
+{{< pdf-viewer research/administering-accountability/administering_their_own_accountability.pdf ../../ >}}
+
+```{=html}
 </details>
 ```
+

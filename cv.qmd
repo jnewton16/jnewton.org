@@ -6,11 +6,8 @@ page-layout: full
 ::: {.cv-toolbar}
 [Download CV (PDF)](files/CV.pdf){.btn .btn-primary download="CV.pdf"}
 
-[Open in new tab](files/CV.pdf){.btn .btn-outline-secondary target="_blank" rel="noopener"}
 :::
 
-```{=html}
-<iframe src="files/CV.pdf" class="pdf-viewer" title="Jordon Newton — Curriculum Vitae"></iframe>
-```
+{{< pdf-viewer files/CV.pdf >}}
 
 If the document does not display, [access the PDF directly](files/CV.pdf).

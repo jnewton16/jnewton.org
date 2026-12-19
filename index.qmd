@@ -28,7 +28,7 @@ I earned my Ph.D. in Political Science at Washington University in St. Louis in 
 
 {{< include components/_professional-links.qmd >}}
 
-[More about me](about.qmd){.hero-link} [Curriculum vitae](cv.qmd){.hero-link}
+[More about me](about.qmd){.hero-link} [Curriculum Vitae](cv.qmd){.hero-link}
 :::
 :::
 
@@ -43,12 +43,12 @@ I earned my Ph.D. in Political Science at Washington University in St. Louis in 
 <div class="panel-grid">
 <a class="nav-panel" href="research/index.html"><svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h6a2 2 0 0 1 2 2v14a3 3 0 0 0-3-2H4zM20 4h-6a2 2 0 0 0-2 2v14a3 3 0 0 1 3-2h5z"/></svg><h2>Research</h2><p>Publications, working papers, and ongoing projects.</p><span class="panel-action">Explore research <span aria-hidden="true">&#8594;</span></span></a>
 <a class="nav-panel" href="teaching/index.html"><svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><h2>Teaching</h2><p>Course information and resources coming Fall 2027.</p><span class="panel-action">Teaching information <span aria-hidden="true">&#8594;</span></span></a>
-<a class="nav-panel" href="cv.html"><svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8M8 17h8"/></svg><h2>Curriculum vitae</h2><p>Academic appointments, scholarship, and professional experience.</p><span class="panel-action">View CV <span aria-hidden="true">&#8594;</span></span></a>
+<a class="nav-panel" href="cv.html"><svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8M8 17h8"/></svg><h2>Curriculum Vitae</h2><p>Academic appointments, scholarship, and professional experience.</p><span class="panel-action">View CV <span aria-hidden="true">&#8594;</span></span></a>
 </div>
 ```
 
 ::: {.section-heading}
-## Selected research
+## Featured Projects
 
 [View all research →](research/index.qmd)
 :::

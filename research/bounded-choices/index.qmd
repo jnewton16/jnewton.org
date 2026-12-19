@@ -1,13 +1,17 @@
 ---
-title: 'Bounded Choices: The Limits of Rural Sorting'
+title: 'Bounded Choices and Political Sorting: Migration Between Cities and the Countryside'
 author: Jim Gimpel, Jordon Newton, Andrew Reeves
 status: Under Review
 description: Under Review
 stage: working-paper
+abstract: |
+ Do Americans sort politically when they move, and does this process operate similarly across urban and rural space?  Residential mobility is one mechanism through which partisan geography is reproduced, but its effects depend on the kinds of places people leave and enter. Using individual-level voter-file records from nine states between 2012 and 2020, this paper examines migration within and across urban and rural settings. We distinguish four streams: within-rural, within-urban, urban-to-rural, and rural-to-urban moves. The analysis asks whether Democrats and Republicans relocate to destinations that are more politically congruent with their partisan affiliation, net of origin partisanship, demographic traits, state fixed effects, and changes in population density, race, income, and education. The results show substantial partisan sorting among within-metro movers and, notably, even larger gaps among movers crossing the urban–rural boundary. By contrast, within-rural movers sort only modestly, and nonmovers experience little partisan change by remaining in place. These findings show that migration contributes to partisan geography through constrained, uneven, and stream-specific patterns of residential choice.
 ---
 
-**Under Review**
+::: {.feature-panel}
 
-<!-- Add an abstract here, then add links to any public paper or replication files. -->
+**Draft Available on Request**
+
+:::
 
 [Back to research](../index.qmd)

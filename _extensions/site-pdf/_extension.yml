@@ -1,0 +1,5 @@
+title: Site PDF viewer
+version: 1.0.0
+contributes:
+  shortcodes:
+    - pdf-viewer.lua

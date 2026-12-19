@@ -13,8 +13,70 @@ order <- c('short-haul-moves','maybe-later','raising-the-bar','here-today','boun
 projects<-projects[c(intersect(order,names(projects)),setdiff(names(projects),order))]
 authors <- function(m){a<-m$author;if(length(a)==1 && is.character(a))a<-trimws(strsplit(a,',')[[1]]);a<-sub('^and ','',unlist(a));paste(vapply(a,function(n)if(n=='Jordon Newton')paste0('<strong>',esc(n),'</strong>') else if(nzchar(val(co[[n]])))link(n,co[[n]]) else esc(n),''),collapse=', ')}
 venue <- function(m) if(identical(m$stage,'publication'))paste0(val(m[['publication-venue']]),' · ',val(m$year)) else if(identical(m$stage,'working-paper'))val(m$status) else ''
-materials <- function(m,prefix=''){out<-c(link('Project details',paste0(prefix,m$slug,'/index.html')));if(nzchar(val(m$doi)))out<-c(out,link('Journal article',paste0('https://doi.org/',m$doi)));for (item in m$materials){u<-val(item$url);if(!grepl('^https?://',u))u<-paste0(prefix,m$slug,'/',u);out<-c(out,link(item$label,u))};paste(out,collapse=' <span aria-hidden="true">·</span> ')}
-entry <- function(m){ab<-if(nzchar(val(m$abstract)))paste0('<details class="research-abstract"><summary>Abstract</summary>',para(m$abstract),'</details>')else '';paste0('<article class="research-entry">',if(nzchar(venue(m)))paste0('<div class="eyebrow">',esc(venue(m)),'</div>'),'<h3>',link(m$title,paste0(m$slug,'/index.html')),'</h3><p class="research-authors">',authors(m),'</p><div class="research-actions">',materials(m),'</div>',ab,'</article>')}
+materials <- materials <- function(m, prefix='') {
+  out <- character(0)
+  
+  if (!identical(m$stage, 'in-progress')) {
+    out <- c(out, link('Project details',
+                       paste0(prefix, m$slug, '/index.html')))
+  }
+  
+  if (nzchar(val(m$doi))) {
+    out <- c(out, link('Journal article',
+                       paste0('https://doi.org/', m$doi)))
+  }
+  
+  for (item in m$materials) {
+    u <- val(item$url)
+    if (!grepl('^https?://', u)) {
+      u <- paste0(prefix, m$slug, '/', u)
+    }
+    out <- c(out, link(item$label, u))
+  }
+  
+  paste(out, collapse=' <span aria-hidden="true">·</span> ')
+}
+entry <- entry <- function(m) {
+  
+  paper_title <- if (identical(m$stage, 'in-progress')) {
+    esc(m$title)
+  } else {
+    link(m$title, paste0(m$slug, '/index.html'))
+  }
+  
+  ab <- if (nzchar(val(m$abstract))) {
+    paste0(
+      '<details class="research-abstract">',
+      '<summary>Abstract</summary>',
+      para(m$abstract),
+      '</details>'
+    )
+  } else ''
+  
+  actions <- materials(m)
+  
+  paste0(
+    '<article class="research-entry">',
+    
+    if (nzchar(venue(m))) {
+      paste0('<div class="eyebrow">',
+             esc(venue(m)), '</div>')
+    },
+    
+    '<h3>', paper_title, '</h3>',
+    
+    '<p class="research-authors">',
+    authors(m), '</p>',
+    
+    if (nzchar(actions)) {
+      paste0('<div class="research-actions">',
+             actions, '</div>')
+    },
+    
+    ab,
+    '</article>'
+  )
+}
 sections<-c('publication'='Publications','working-paper'='Working Papers','in-progress'='Research in Progress')
 research<-paste(vapply(names(sections),function(s){
   items<-Filter(function(m)identical(m$stage,s),projects)

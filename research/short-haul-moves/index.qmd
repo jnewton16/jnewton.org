@@ -8,13 +8,15 @@ year: 2025
 doi: 10.1177/10780874251380677
 stage: publication
 publication-venue: Urban Affairs Review
+abstract: |
+  We consider how the high volume of short-distance migration within metropolitan areas contributes to partisan sorting across the United States. Compared to long-distance moves, these local moves involve many more individuals each year and thus have substantial potential to shape political geography. At the same time, short-distance moves set a high bar for any assortative hypothesis because local movers face more limited destination options. If one cannot find a more politically compatible neighborhood nearby, it may be impossible to move to one. We draw on voter records comparing movers and nonmovers within 215 metro areas across nine states. Our results show surprisingly high levels of sorting even when moves occur within the same core-based statistical area and state. These patterns persist even after accounting for other destination characteristics known to influence relocation. Short-distance moves contribute modestly but meaningfully to the growing political lopsidedness of many legislative districts between censuses.
 ---
 
-**Published**
+::: {.cv-toolbar}
 
-*Urban Affairs Review* (2025)
+[<i class="bi bi-box-arrow-up-right"></i> Journal Article](https://doi.org/10.1177/10780874251380677){.btn .btn-primary target="_blank" rel="noopener"}
 
-[Journal article](https://doi.org/10.1177/10780874251380677)
+:::
 
 <!-- Add an abstract here, then add links to any public paper or replication files. -->
 

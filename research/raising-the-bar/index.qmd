@@ -4,10 +4,33 @@ author: Jordon Newton
 status: Working Paper
 description: Working Paper
 stage: working-paper
+abstract: |
+          Ballot measures are stuck between competing concerns; on one hand, they provide an essential check on state legislatures and provide underrepresented groups a path to legislating, while on the other they risk populist and special-interest takeover. In response to the rising rate of citizen proposals, some state legislatures have aimed to place a heightened approval requirement on constitutional amendments. I examine the potential impact of four institutional designs found in current state law or recently proposed by state legislatures. Using historical amendment outcomes and precinct-level election returns from 2024, I estimate counterfactual passage rates under each institutional design. These results highlight substantial differences between mechanisms. Measures that provide for additional approval requirements, such as requiring approval in consecutive elections or from every congressional district in a state, tend to be more restrictive than smaller increases in the required approval rate. These results demonstrate that the restrictiveness of amendment approval thresholds depends on institutional design, and clarify how different approval mechanisms correspond to various rationales for restricting the amendment process.
+
+materials:
+  - label: Current Version
+    url: supermajority_thresholds.pdf
+
 ---
 
-**Working Paper**
+::: {.cv-toolbar}
 
-<!-- Add an abstract here, then add links to any public paper or replication files. -->
+[<i class="bi bi-file-earmark-pdf"></i> Working Paper](supermajority_thresholds.pdf){.btn .btn-primary target="_blank"}
+
+:::
+
 
 [Back to research](../index.qmd)
+
+## Manuscript
+
+```{=html}
+<details class="research-abstract">
+  <summary>Read the working paper</summary>
+```
+
+{{< pdf-viewer research/raising-the-bar/supermajority_thresholds.pdf ../../ >}}
+
+```{=html}
+</details>
+```

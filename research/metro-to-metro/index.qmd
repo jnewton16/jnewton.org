@@ -1,13 +1,17 @@
 ---
-title: Metro-to-Metro Migration and Political Sorting Within States
+title: Metro-to-Metro Migration and Political Sorting within States
 author: Jim Gimpel, Jordon Newton, Andrew Reeves
 status: Under Review
 description: Under Review
 stage: working-paper
+abstract: |
+ This paper examines whether internal migration across metropolitan areas within the same state contributes to partisan geographic sorting. While residential moves are usually driven by economic or personal factors, we assess how political preferences influence destination choices. Using voter file data from nine states between 2012 and 2020, we track metro-to-metro movers and analyze the partisan composition of their new locations across multiple geographic levels. We find modest partisan differentiation at the metro level: Democrats and Republicans tend to move to similar regions. However, sharper partisan sorting appears within metros. Democratic movers, in particular, are more likely to settle in ZIP codes, census tracts, and block groups with higher Democratic registration. These patterns suggest a two-step migration process: broad relocation is constrained, but neighborhood-level selection reflects ideological alignment. As a result, metro-to-metro moves only modestly shift regional political balances but more clearly reinforce localized partisan enclaves through neighborhood-level residential sorting.
 ---
 
-**Under Review**
+::: {.feature-panel}
 
-<!-- Add an abstract here, then add links to any public paper or replication files. -->
+**Draft Available on Request**
+
+:::
 
 [Back to research](../index.qmd)

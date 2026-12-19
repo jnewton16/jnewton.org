@@ -4,9 +4,22 @@ author: Amaan Charaniya, Jordon Newton, William Nomikos, and Michael Olson
 status: Working Paper
 description: Working Paper
 stage: working-paper
+abstract: |
+ Despite substantial evidence that international interventions help resolve intrastate violence, the occupations that follow them often fail to build stable democracies that facilitate out-group representation. We argue that the presence of occupying troops has meaningful short-term consequences for representation, but that democratization will fail if domestic actors do not break down conflictual social cleavages by changing norms or maintaining inclusive institutions. To test our expectations, we examine the Reconstruction period (1865-1877) in the American South following the U.S. Civil War. Our analysis uses original state legislative roll call data to measure legislators' preferences. We pair these data with detailed information on legislators and the districts they represent.  We show that in several states occupation by federal troops is associated with better representational outcomes for African Americans, but that these gains did not persist beyond Reconstruction. Our results highlight the value and limitations of post-conflict occupations for facilitating democratic transitions. 
+
 ---
 
-**Working Paper**
+::: {.feature-panel}
+
+**Awards**
+
+- Honorable Mention, Best Paper Award, Southern Political Science Association, 2023
+
+:::
+
+::: {.feature-panel}
+**Draft Available on Request**
+:::
 
 <!-- Add an abstract here, then add links to any public paper or replication files. -->
 
