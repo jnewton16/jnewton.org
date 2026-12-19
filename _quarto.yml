@@ -12,6 +12,9 @@ website:
   favicon: images/favicon.svg
   description: "I am a political scientist studying political institutions, legislative behavior, and representation in American politics."
   image: images/social-preview.png
+  open-graph: true
+  twitter-card:
+    card-style: summary_large_image
   navbar:
     right:
       - href: index.qmd
