@@ -8,6 +8,7 @@ project:
     - research/**/*.pdf
 website:
   title: "Jordon Newton"
+  site-url: https://www.jnewton.org
   navbar:
     right:
       - href: index.qmd
