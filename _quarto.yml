@@ -12,9 +12,12 @@ website:
   favicon: images/favicon.svg
   description: "I am a political scientist studying political institutions, legislative behavior, and representation in American politics."
   image: images/social-preview.png
-  open-graph: true
+  open-graph:
+    title: "Jordon Newton | Political Scientist"
+    image: images/social-preview.png
   twitter-card:
     card-style: summary_large_image
+    image: images/social-preview.png  
   navbar:
     right:
       - href: index.qmd
@@ -27,7 +30,7 @@ website:
         text: CV
       - href: about.qmd
         text: About
-  page-footer: "Jordon Newton · Political Science"
+  page-footer: "Jordon Newton · Political Scientist"
   search: true
 format:
   html:

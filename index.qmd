@@ -4,6 +4,14 @@ page-layout: full
 format:
   html:
     title-block-style: none
+image: images/social-preview.png
+open-graph:
+  title: "Jordon Newton | Political Scientist"
+  image: images/social-preview.png
+twitter-card:
+  title: "Jordon Newton | Political Scientist"
+  card-style: summary_large_image
+  image: images/social-preview.png
 ---
 
 ::: {.hero .hero-layout}
