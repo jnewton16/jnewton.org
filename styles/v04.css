@@ -154,3 +154,16 @@
 .research-abstract summary:hover {
   color: var(--accent) !important;
 }
+
+/* Pawlitical Science footer link */
+
+.nav-footer a[href*="/pets/"] {
+  color: var(--brass);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-footer a[href*="/pets/"]:hover {
+  color: var(--bs-body-color);
+  text-decoration: underline;
+}

@@ -1,0 +1,452 @@
+# Edit caption: text, or use empty quotes for no caption.
+# placement: portrait, featured, gallery, or exclude. Exactly one portrait per pet.
+# Order within each group follows the order of entries in this file.
+# alt is a visual description for accessibility, separate from the caption.
+mio:
+  img-0059.webp:
+    placement: gallery
+    caption: Collecting solar energy
+    alt: Mio lying in a patch of clover
+    width: 1600
+    height: 1200
+  img-1234.webp:
+    placement: gallery
+    caption: ''
+    alt: Mio resting on a brown couch
+    width: 848
+    height: 1600
+  img-3727.webp:
+    placement: gallery
+    caption: The dress code is oppressive.
+    alt: Mio wearing a costume and green leash outdoors
+    width: 1600
+    height: 1200
+  img-3926.webp:
+    placement: featured
+    caption: Already judging you.
+    alt: Mio on her back with her paws curled
+    width: 1200
+    height: 1600
+  img-4363.webp:
+    placement: gallery
+    caption: ''
+    alt: Mio at an outdoor table at night
+    width: 901
+    height: 1600
+  img-5939.webp:
+    placement: gallery
+    caption: ''
+    alt: Mio at an outdoor table under a red umbrella
+    width: 1200
+    height: 1600
+  img-5958.webp:
+    placement: gallery
+    caption: ''
+    alt: Mio curled up asleep on a couch
+    width: 1600
+    height: 1200
+  img-6016.webp:
+    placement: gallery
+    caption: Demanding a seat at the table.
+    alt: Mio sitting beside a metal patio table
+    width: 1200
+    height: 1600
+  img-6266.webp:
+    placement: gallery
+    caption: ''
+    alt: Mio and Corley sharing a blue dog bed
+    width: 1600
+    height: 1200
+  img-6385.webp:
+    placement: gallery
+    caption: ''
+    alt: Mio sitting in front of a colorful mural
+    width: 1200
+    height: 1600
+  img-6697.webp:
+    placement: gallery
+    caption: ''
+    alt: Mio resting on a lawn
+    width: 1600
+    height: 1200
+  img-6706.webp:
+    placement: gallery
+    caption: Judging you discreetly.
+    alt: Mio peeking out from beneath a wooden table
+    width: 1200
+    height: 1600
+  img-6962.webp:
+    placement: featured
+    caption: Conducting solar research.
+    alt: Mio lying in a sunny patch of grass
+    width: 1600
+    height: 1200
+  img-7982.webp:
+    placement: gallery
+    caption: ''
+    alt: Mio wearing colorful beads outdoors
+    width: 1200
+    height: 1600
+  mio-badminton.webp:
+    placement: gallery
+    caption: ''
+    alt: Mio lying in the grass beside a shuttlecock
+    width: 1600
+    height: 1200
+  mio-cozy.webp:
+    placement: gallery
+    caption: ''
+    alt: Mio wrapped in a blanket
+    width: 900
+    height: 1600
+  mio-lazy.webp:
+    placement: gallery
+    caption: Putting praxis into practice.
+    alt: Mio sprawled beside her bed and a green toy
+    width: 1200
+    height: 1600
+  mio-octopus.webp:
+    placement: featured
+    caption: The octopus won.
+    alt: Mio peeking through a blue plush octopus
+    width: 1200
+    height: 1600
+  mio-pretty.webp:
+    placement: gallery
+    caption: ''
+    alt: Mio sitting on an outdoor wooden bench
+    width: 1600
+    height: 1200
+  portrait.webp:
+    placement: portrait
+    caption: ''
+    alt: Mio standing outdoors licking her nose
+    width: 1600
+    height: 1200
+  mio-turkey.webp:
+    placement: gallery
+    caption: Redistributing the turkey.
+    alt: Mio reaching toward a piece of turkey
+    width: 1600
+    height: 1200
+corley:
+  img-0253.webp:
+    placement: gallery
+    caption: Is it dinner yet?
+    alt: Corley peeking out from a patterned blanket
+    width: 1600
+    height: 1200
+  img-0278.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley lying on his back on a couch
+    width: 1200
+    height: 1600
+  img-0310.webp:
+    placement: featured
+    caption: ''
+    alt: Corley upside down on a couch
+    width: 1600
+    height: 1200
+  img-0323.webp:
+    placement: featured
+    caption: Making friends one human at a time.
+    alt: Corley smiling in a field
+    width: 1200
+    height: 1600
+  img-0328.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley reclining on a brown couch
+    width: 1600
+    height: 1200
+  img-0381.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley lying beside a gray cat on a blue blanket
+    width: 1200
+    height: 1600
+  img-0401.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley in profile outdoors
+    width: 1200
+    height: 1600
+  img-0450.webp:
+    placement: featured
+    caption: I wanted to eat dinner, not become it.
+    alt: Corley wearing a baked potato costume
+    width: 1600
+    height: 1200
+  img-0459.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley sitting among fallen leaves
+    width: 1200
+    height: 1600
+  img-0467.webp:
+    placement: gallery
+    caption: Dinner is late
+    alt: Corley resting his head on a window cushion
+    width: 1600
+    height: 1200
+  portrait.webp:
+    placement: portrait
+    caption: ''
+    alt: Corley sitting outdoors on a rocky path
+    width: 1200
+    height: 1600
+  img-6081.webp:
+    placement: gallery
+    caption: Saying hi from the high spot
+    alt: Corley standing on an elevated spot indoors
+    width: 1200
+    height: 1600
+  img-6146.webp:
+    placement: gallery
+    caption: More cuddles, please.
+    alt: Corley leaning back against a person
+    width: 1200
+    height: 1600
+  img-6270.webp:
+    placement: gallery
+    caption: Waiting for his people.
+    alt: Corley looking out through a window
+    width: 1600
+    height: 1200
+  img-6432.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley smiling at the camera indoors
+    width: 1200
+    height: 1600
+  img-6461.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley peeking out of blankets
+    width: 1200
+    height: 1600
+  img-6563.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley sprawled over the arm of a couch
+    width: 1200
+    height: 1600
+  img-6574.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley sitting on a metal patio chair
+    width: 900
+    height: 1600
+  img-6704.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley on a bench in front of a colorful sign
+    width: 1600
+    height: 1200
+  img-8267.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley lying belly-up on a red chair
+    width: 1600
+    height: 1200
+  img-8625.webp:
+    placement: gallery
+    caption: ''
+    alt: Corley standing on a green outdoor ramp
+    width: 1200
+    height: 1600
+oscar:
+  img-0142.webp:
+    placement: gallery
+    caption: ''
+    alt: Oscar among plants by a window
+    width: 1200
+    height: 1600
+  img-0309.webp:
+    placement: gallery
+    caption: ''
+    alt: Oscar stretched out on a window perch
+    width: 1600
+    height: 1200
+  img-1286.webp:
+    placement: gallery
+    caption: Exploratory research.
+    alt: Oscar sitting in a box with colorful fabric
+    width: 1200
+    height: 1600
+  img-4041.webp:
+    placement: gallery
+    caption: ''
+    alt: Oscar looking down from the top of a shelf
+    width: 1200
+    height: 1600
+  img-4190.webp:
+    placement: featured
+    caption: Head of Oversight, reporting from the kitchen cabinets.
+    alt: Oscar on top of the kitchen cabinets
+    width: 1200
+    height: 1600
+  img-4209.webp:
+    placement: gallery
+    caption: ''
+    alt: Oscar peeking out of a small cat house
+    width: 1200
+    height: 1600
+  img-4284.webp:
+    placement: featured
+    caption: Working on his spread sheets.
+    alt: Oscar peeking out from under a bedsheet
+    width: 1600
+    height: 1200
+  img-4286.webp:
+    placement: gallery
+    caption: ''
+    alt: Oscar lying on a bed
+    width: 1200
+    height: 1600
+  img-4907.webp:
+    placement: gallery
+    caption: ''
+    alt: Close-up of Oscar lying on his side
+    width: 1200
+    height: 1600
+  img-5208.webp:
+    placement: gallery
+    caption: Excel-lent sheet management.
+    alt: Oscar peeking out from purple sheets
+    width: 1600
+    height: 1200
+  img-6071.webp:
+    placement: gallery
+    caption: ''
+    alt: Oscar peeking out from a wooden drawer
+    width: 1200
+    height: 1600
+  portrait.webp:
+    placement: portrait
+    caption: ''
+    alt: Oscar sitting upright on a wooden floor
+    width: 1200
+    height: 1600
+  img-6416.webp:
+    placement: featured
+    caption: It's a trap.
+    alt: Oscar curled up with his belly exposed
+    width: 1600
+    height: 1200
+  img-6544.webp:
+    placement: gallery
+    caption: Keeping an eye on things.
+    alt: Oscar on top of a tall shelving unit
+    width: 1600
+    height: 1200
+  img-6635.webp:
+    placement: gallery
+    caption: ''
+    alt: Oscar asleep on a dark couch
+    width: 1200
+    height: 1600
+  img-6689.webp:
+    placement: gallery
+    caption: ''
+    alt: Oscar peeking around a window-side chair
+    width: 1200
+    height: 1600
+  img-6731.webp:
+    placement: gallery
+    caption: ''
+    alt: Oscar curled up on a patterned chair
+    width: 1200
+    height: 1600
+  img-7023.webp:
+    placement: gallery
+    caption: I thought you said spread sheets. Why are we at the computer?
+    alt: Oscar lying on a laptop
+    width: 1600
+    height: 1200
+  img-7261.webp:
+    placement: gallery
+    caption: ''
+    alt: Oscar resting beside houseplants
+    width: 1200
+    height: 1600
+  img-7844.webp:
+    placement: gallery
+    caption: Oversight is exhausting.
+    alt: Oscar asleep on a high shelf
+    width: 1600
+    height: 1200
+  img-8228.webp:
+    placement: gallery
+    caption: ''
+    alt: Oscar beside a plush cat on top of a cabinet
+    width: 1600
+    height: 1200
+sylvie:
+  81545817520-290c3c61-8333-4835-a471-75aae32a2245.webp:
+    placement: featured
+    caption: Following the election returns
+    alt: Sylvie watching a television showing election coverage
+    width: 1200
+    height: 1600
+  img-0214.webp:
+    placement: gallery
+    caption: ''
+    alt: Sylvie and Oscar sitting together
+    width: 1200
+    height: 1600
+  img-0277.webp:
+    placement: gallery
+    caption: ''
+    alt: Sylvie resting on a patterned chair
+    width: 1200
+    height: 1600
+  img-0279.webp:
+    placement: gallery
+    caption: Rainbow cat
+    alt: Sylvie lying on a red chair with a rainbow of light
+    width: 1200
+    height: 1600
+  img-0354.webp:
+    placement: featured
+    caption: The plant was in the way.
+    alt: Sylvie curled up inside a green flowerpot
+    width: 1200
+    height: 1600
+  img-0452.webp:
+    placement: gallery
+    caption: ''
+    alt: Sylvie peeking over the edge of a bathtub
+    width: 1200
+    height: 1600
+  img-6684.webp:
+    placement: gallery
+    caption: The Purrfessor has something to say.
+    alt: Sylvie looking up with her mouth open inside a round toy
+    width: 1200
+    height: 1600
+  img-6736.webp:
+    placement: gallery
+    caption: ''
+    alt: Sylvie stretched out on a patterned blanket
+    width: 1600
+    height: 1200
+  img-7029.webp:
+    placement: featured
+    caption: Deforestation in progress.
+    alt: Sylvie reaching toward a leafy houseplant
+    width: 1600
+    height: 1200
+  portrait.webp:
+    placement: portrait
+    caption: ''
+    alt: Sylvie resting on a red chair near a plant
+    width: 1200
+    height: 1600
+  img-7217.webp:
+    placement: gallery
+    caption: ''
+    alt: Sylvie grooming Oscar
+    width: 1600
+    height: 1200

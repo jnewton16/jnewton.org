@@ -1,11 +1,14 @@
 project:
   type: website
   output-dir: _site
-  pre-render: components/build.R
+  pre-render:
+    - components/build.R
+    - pets/_build.R
   resources:
     - files/**
     - pdfjs/**
     - research/**/*.pdf
+    - pets/images/**
 website:
   title: "Jordon Newton"
   site-url: https://www.jnewton.org
@@ -30,7 +33,7 @@ website:
         text: CV
       - href: about.qmd
         text: About
-  page-footer: "Jordon Newton · Political Scientist"
+  page-footer: 'Jordon Newton · [Pawlitical Science Department](/pets/index.qmd)'
   search: true
 format:
   html:
@@ -40,4 +43,5 @@ format:
     css:
       - styles/components.css
       - styles/v04.css
+      - styles/pets.css
     toc: false

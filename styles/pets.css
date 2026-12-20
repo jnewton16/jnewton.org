@@ -1,0 +1,57 @@
+/* Pawlitical Science. All rules are scoped to the pet page. */
+#quarto-document-content > .pet-page {
+  grid-column: body-start / body-end !important;
+  width: 100%; max-width: 1100px; min-width: 0;
+  margin-inline: auto; box-sizing: border-box;
+}
+.pet-page { color: var(--bs-body-color, #233e34); }
+.pet-page *, .pet-page *::before, .pet-page *::after { box-sizing: border-box; }
+.pet-intro { text-align: center; padding: 2rem 0 2.5rem; }
+.pet-intro h1 { font-family: 'Source Serif 4', Georgia, serif; font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.12; margin: .6rem 0 1rem; border: 0; }
+.pet-intro h1::after { content: ''; display: block; width: 60px; height: 3px; background: var(--brass, #bc945b); margin: 1.1rem auto; }
+.pet-kicker { font-size: .72rem; letter-spacing: .13em; text-transform: uppercase; color: var(--accent, #426b53); font-weight: 600; margin: 0; }
+.pet-tagline { font-style: italic; font-size: 1.05rem; margin: 0 auto 1.25rem; max-width: 36rem; }
+.pet-jump { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; }
+.pet-jump a { color: inherit; text-decoration: none; border: 1px solid var(--edge, #c7cfc1); border-radius: 3px; padding: .35rem 1rem; }
+.pet-jump a:hover, .pet-jump a:focus-visible { border-color: var(--brass, #bc945b); text-decoration: underline; }
+.pet-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+.pet-card { min-width: 0; background: var(--panel, #e7ece2); border-top: 4px solid var(--brass, #bc945b); border-radius: 3px; overflow: hidden; scroll-margin-top: 5rem; }
+.pet-page .pet-photo { margin: 0; min-width: 0; }
+.pet-photo a { display: block; overflow: hidden; background: var(--bs-body-bg, #f8f6ef); }
+.pet-photo img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; object-position: center; transition: transform .2s; }
+.pet-photo a:hover img { transform: scale(1.035); }
+.pet-photo a:focus-visible { outline: 3px solid var(--brass, #bc945b); outline-offset: -3px; }
+.pet-portrait img { aspect-ratio: 4 / 3; object-position: center 36%; }
+.pet-portrait figcaption { padding: .5rem 1rem 0; text-align: right; font-style: italic; }
+.pet-page figcaption { font-size: .78rem; line-height: 1.35; color: var(--bs-body-color, #233e34); margin: .4rem 0 0; }
+.pet-bio { padding: 1.2rem 1.35rem .6rem; }
+.pet-bio h2 { color: inherit; font-family: 'Source Serif 4', Georgia, serif; font-size: 2.1rem; margin: .2rem 0; border: 0; padding: 0; }
+.pet-role { color: var(--accent, #426b53); font-style: italic; font-size: 1.03rem; margin: 0 0 .9rem; }
+.pet-interests { border-top: 1px solid var(--edge, #c7cfc1); padding-top: .85rem; font-size: .95rem; }
+.pet-field { padding: 0 1.35rem 1.35rem; }
+.pet-field h3 { color: inherit; font-size: 1.15rem; margin: .25rem 0 .8rem; }
+.pet-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem .65rem; }
+.pet-more { margin-top: 1rem; border-top: 1px solid var(--edge, #c7cfc1); }
+.pet-more summary { cursor: pointer; color: var(--bs-body-color, #233e34) !important; font-weight: 600; padding: .8rem 0 .25rem; }
+.pet-more summary span { font-size: .85rem; font-weight: 400; color: var(--accent, #426b53); }
+.pet-more[open] .pet-photos { padding-top: .8rem; }
+.pet-footer { text-align: center; padding: 2rem 1rem; margin: 2rem 0; border-top: 1px solid var(--edge, #c7cfc1); }
+.pet-footer p { font-style: italic; font-family: 'Source Serif 4', Georgia, serif; font-size: 1.1rem; }
+.pet-dialog { width: min(94vw, 1000px); max-width: 94vw; max-height: 94vh; max-height: 94dvh; padding: .75rem; border: 1px solid var(--brass, #bc945b); border-radius: 5px; background: var(--bs-body-bg, #f8f6ef); color: var(--bs-body-color, #233e34); }
+.pet-dialog:not([open]) { display: none; }
+.pet-dialog::backdrop { background: rgba(0,0,0,.82); }
+.pet-dialog-bar { display: flex; align-items: center; gap: .6rem; margin-bottom: .6rem; }
+.pet-dialog-bar button { border: 1px solid var(--edge, #c7cfc1); color: inherit; background: var(--panel, #e7ece2); padding: .4rem .8rem; border-radius: 3px; cursor: pointer; }
+.pet-dialog-bar button:focus-visible { outline: 2px solid var(--brass, #bc945b); outline-offset: 2px; }
+.pet-dialog-bar [data-pet-close] { margin-left: auto; }
+.pet-dialog img { display: block; max-width: 100%; max-height: 73vh; max-height: 73dvh; width: auto; height: auto; margin: auto; object-fit: contain; }
+.pet-dialog [data-pet-caption] { text-align: center; margin: .65rem 0 0; }
+@media (max-width: 760px) { .pet-grid { grid-template-columns: minmax(0, 1fr); } .pet-intro { padding-top: 1rem; } }
+@media (max-width: 380px) { .pet-photos { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pet-bio, .pet-field { padding-inline: .9rem; } }
+@media (prefers-reduced-motion: reduce) { .pet-photo img { transition: none; } }
+
+/* Profile refinements */
+.pet-role strong { font-weight: 750; font-style: normal; }
+.pet-skills { font-size: .95rem; margin-top: .65rem; }
+.pet-bio .pet-biography { margin: .8rem 0; }
+.pet-page [hidden] { display: none !important; }

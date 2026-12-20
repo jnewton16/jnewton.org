@@ -1,0 +1,50 @@
+# Write your own subtitle and biographies here. Empty text is hidden on the page.
+# For a longer biography, replace the empty quotes with | and indent the paragraphs.
+# emphasis: optionally bold a word within a role.
+title: Pawlitical Science Department
+subtitle: Meet the Furculty. They have tenure, and they know it.
+pets:
+  mio:
+    name: Mio
+    role: The Grader
+    biography: ''
+    interests:
+      - Solar power
+      - Revolutionary politics
+    skills:
+      - Putting revolutionary praxis into practice
+      - Judging you (your performance has been disappointing)
+      - Selective hearing
+  corley:
+    name: Corley
+    role: The Social Scientist
+    emphasis: Social
+    biography: ''
+    interests:
+      - Social networks
+      - Food politics
+    skills:
+      - Building his own social network one human at a time
+      - Cuddling
+      - Being a potato
+  oscar:
+    name: Oscar
+    role: Head of Oversight
+    biography: ''
+    interests:
+      - Institutional oversight
+      - Exploratory research
+    skills:
+      - Spread sheets
+      - Laying tummy traps
+      - Finding the highest point in any room
+  sylvie:
+    name: Sylvie
+    role: The Purrfessor
+    biography: ''
+    interests:
+      - Environmental politics, particularly deforestation
+    skills:
+      - Hands-on botanical research
+      - Plant removal
+      - Sustained purring
